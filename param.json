@@ -1,0 +1,66 @@
+{
+    "optical_flow": [
+        {
+            "enable": {
+                "RNGFND1_TYPE": 10,
+                "FLOW_TYPE": 5
+            },
+            "config": {
+                "RNGFND1_MAX_CM": 800,
+                "RNGFND1_MIN_CM": 1,
+                "SERIAL2_BAUD": 115,
+                "SERIAL2_PROTOCOL": 1
+            }
+        }
+    ],
+    "gps": [
+        {
+            "enable": {
+                "RNGFND1_TYPE": 24,
+                "FLOW_TYPE": 6
+            },
+            "config": {
+                "RNGFND1_MAX_CM": 700,
+                "RNGFND1_MIN_CM": 20,
+                "SERIAL2_BAUD": 230,
+                "SERIAL2_PROTOCOL": 5
+            }
+        }
+    ],
+    "esc4in1": [
+        {
+            "enable": {
+                "MOT_PWM_TYPE": 5
+            },
+            "config": {
+                "SERVO_BLH_AUTO": 1,
+                "SERVO1_FUNCTION": 0,
+                "SERVO2_FUNCTION": 0,
+                "SERVO3_FUNCTION": 0,
+                "SERVO4_FUNCTION": 0,
+                "SERVO9_FUNCTION": 33,
+                "SERVO10_FUNCTION": 34,
+                "SERVO11_FUNCTION": 35,
+                "SERVO12_FUNCTION": 36
+            }
+        }
+    ],
+    "esc1in1": [
+        {
+            "enable": {
+                "MOT_PWM_TYPE": 0
+            },
+            "config": {
+                "SERVO_BLH_AUTO": 0,
+                "SERVO1_FUNCTION": 33,
+                "SERVO2_FUNCTION": 34,
+                "SERVO3_FUNCTION": 35,
+                "SERVO4_FUNCTION": 36,
+                "SERVO9_FUNCTION": 0,
+                "SERVO10_FUNCTION": 0,
+                "SERVO11_FUNCTION": 0,
+                "SERVO12_FUNCTION": 0
+            }
+        }
+    ]
+}
